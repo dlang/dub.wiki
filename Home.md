@@ -1,6 +1,6 @@
 # Welcome to the dub wiki!
 
-## In spite of a real wiki...
+## General information
 
 Help and additional information for the usage may be found at either
 * The front page [README.md](https://github.com/rejectedsoftware/dub/blob/master/README.md)!
@@ -10,3 +10,7 @@ Help and additional information for the usage may be found at either
  * Which is similar to using the newsgroup server at [nntp://forum.rejectedsoftware.com:119/rejectedsoftware.dub/](nntp://forum.rejectedsoftware.com:119/rejectedsoftware.dub/)
  * (FYI: Both applications, the newsgroup server and the forum software are written using vibe.d - see the [github page of vibe.d](https://github.com/rejectedsoftware/vibe.d))
 * Last but not least: the code!
+
+## Development matters
+
+ * [[SDL based package format draft]]
