@@ -14,3 +14,4 @@ Help and additional information for the usage may be found at either
 ## Development matters
 
  * [[SDL based package format draft]]
+ * [[Separate compilation and caching of dependencies]]
