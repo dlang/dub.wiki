@@ -38,7 +38,7 @@ Since it is impractical and undesirable to directly list all of those properties
     .dub/build/acbd18db4cc2f85cedef654fccc4a4d8/
     ```
 
-2. use the name of the selected configuration, build type, compiler and architecture and perform a hash digest over all version identifiers and build type flags inherited from upwards the dependency graph. This approach increases the chances to reuse a folder, offers at least a partially readable build-id and still guarantees a practical length of the ID.
+2. use the name of the selected configuration, build type, compiler and architecture and perform a hash digest over all version identifiers and build type flags inherited from upwards the dependency graph. This offers at least a partially readable build-id and still guarantees a practical length of the ID.
 
     ```
     .dub/build/metro-debug-x86-dmd-acbd18db4cc2f85cedef654fccc4a4d8/
