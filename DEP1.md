@@ -1,3 +1,5 @@
+# Sdl based package format draft
+
 ## Introduction
 
 The package format is based on the existing [JSON format](http://code.dlang.org/package-format), but used [SDL](http://sdl.ikayzo.org/) instead. The new format has a few key advantages:
