@@ -1,0 +1,6 @@
+The following list contains proposals for extending DUB's functionality. Everyone can add a proposal. It should reasonably describe all relevant interactions and must be specified in detail, so that an implementation can be derived from it.
+
+ID       | Description                                      | Status
+---------|--------------------------------------------------|------------
+[[DEP1]] | SDL based package format draft                   | Draft
+[[DEP2]] | Separate compilation and caching of dependencies | Implemented
