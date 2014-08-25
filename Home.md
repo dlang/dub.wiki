@@ -4,6 +4,7 @@
 
 Help and additional information for the usage may be found at either
 * The front page [README.md](https://github.com/rejectedsoftware/dub/blob/master/README.md)!
+* Information about [[version management]]
 * The command line (write "dub help"), available after building or installing a precompiled binary.
 * The [dub registry](http://registry.vibed.org/), containing information of e.g. the configuration format ("[dub.json](http://registry.vibed.org/package-format)") and how to [publish your own stuff](http://registry.vibed.org/publish)!
 * Getting in touch with other developers: http://forum.rejectedsoftware.com/groups/rejectedsoftware.dub/
