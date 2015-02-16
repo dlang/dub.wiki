@@ -1,7 +1,7 @@
 Various Dub Recipes
 ===================
 
-* [Creating windows package that has 32 and 64-bit dlls](#Creating-windows-package-that-has-32-and-64-bit-dlls)
+* [Creating windows package that has 32 and 64-bit dlls](#creating-windows-package-that-has-32-and-64-bit-dlls)
 
 ###Creating windows package that has 32 and 64-bit dlls
 1. Create `lib` and `lib64` folders in your project root (the same folder as `dub.json`)
