@@ -2,6 +2,7 @@ Various Dub Recipes
 ===================
 
 * [Creating windows package that has 32 and 64-bit dlls](#creating-windows-package-that-has-32-and-64-bit-dlls)
+* [Working with submodules or packages that are not in the registry](#working-with-submodules-or-packages-that-are-not-in-the-registry)
 
 ###Creating windows package that has 32 and 64-bit dlls
 1. Create `lib` and `lib64` folders in your project root (the same folder as `dub.json`)
@@ -24,3 +25,19 @@ Various Dub Recipes
       /lib64
             freetype.dll, etc. 64-bit version
 ```
+
+###Working with submodules or packages that are not in the registry
+
+It is a common practice to either have a project as a git submodule of a master project, or to use an unregistered project as a dependency for development.
+In this setup, setting the project to depend on a project at a given path, rather than looking up the repository, can come handy.
+Here's an example of such a package:
+
+````
+{
+	"name": "dlang-org",
+	"dependencies": [
+		"libddoc": { "path": "./libddoc" },
+		"libdparse": { "path": "./libdparse" }
+	]
+}
+````
