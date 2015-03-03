@@ -23,6 +23,22 @@ license "GPL v2"
 dependency "vibe-d" version=">=0.7.11"
 ```
 
+## Why SDL
+
+SDL was chosen as the preferred candidate, because it achieves the following goals:
+
+ - Support for unquoted command/key names
+ - No root object/table, saving a single level of nesting
+ - Natural attribute syntax (e.g. `dependency vibe-d path="../vibe.d"`)
+ - Reduces nesting by using multiple tags with the same name (e.g. no "dependencies" table necessary)
+ - Supports arbitrary nesting in a way that could be used for natural procedural elements (e.g. `if` or `for`)
+
+The main disadvantage of SDL is it's relatively low use in other projects. However, it can be assumed that most users will have to learn a new language in any case, because they are most probably not fluent with any of the other alternatives either.
+
+Another point that is brought up is that the structure of the package description differs from the JSON based one and thus a separate specification is needed. This is true, but it's also maybe the main selling point for introducing a new format in the first place. The deep nesting occurring in the JSON description can be a major distraction and especially attributes can help a lot to avoid that.
+
+Finally, it has been brought up that SDL's support for date/time fields increases the parser complexity. However, those types are not used by DUB and parsers already exist, so that this doesn't make a difference in practice whatsoever.
+
 ## Global commands
 
 SDL has a structure similar to XML using nodes and attributes. The format we describe here uses nodes with a semantic that is close to a procedural command. The order matters and commands can usually occur multiple times. This is in contrast to the JSON based format, where each field name can only occur once.
