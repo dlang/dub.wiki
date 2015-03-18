@@ -41,3 +41,14 @@ Here's an example of such a package:
 	]
 }
 ````
+
+###Adding multiple versions of a local package
+
+To use different versions of a local package, one can clone the local repo, check out specific versions, and `dub add-local` each clone.
+```sh
+git clone -b v0.2.0 myrepo myrepo-0.2.0
+dub add-local myrepo-0.2.0
+git clone -b v0.2.1 myrepo myrepo-0.2.1
+dub add-local myrepo-0.2.1
+```
+See [#525](https://github.com/D-Programming-Language/dub/issues/525) for more details.
