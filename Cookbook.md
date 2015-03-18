@@ -42,6 +42,13 @@ Here's an example of such a package:
 }
 ````
 
+Another possibility is to add-local a package. This is particular useful during development, when you want to test a package with some libraries using that package.
+
+```sh
+dub add-local myrepo
+dub list
+```
+
 ###Adding multiple versions of a local package
 
 To use different versions of a local package, one can clone the local repo, check out specific versions, and `dub add-local` each clone.
