@@ -3,6 +3,7 @@ Various Dub Recipes
 
 * [Creating windows package that has 32 and 64-bit dlls](#creating-windows-package-that-has-32-and-64-bit-dlls)
 * [Working with submodules or packages that are not in the registry](#working-with-submodules-or-packages-that-are-not-in-the-registry)
+* [Creating a custom main for the test build](#creating-a-custom-main-for-the-test-build)
 
 ###Creating windows package that has 32 and 64-bit dlls
 1. Create `lib` and `lib64` folders in your project root (the same folder as `dub.json`)
@@ -59,3 +60,21 @@ git clone -b v0.2.1 myrepo myrepo-0.2.1
 dub add-local myrepo-0.2.1
 ```
 See [#525](https://github.com/D-Programming-Language/dub/issues/525) for more details.
+
+###Creating a custom main for the test build
+
+You can override the main function that dub creates by passing the path of the file with the custom main implementation to `--main-file` flag. 
+
+example customTest.d
+```
+import dub_test_root; //import the list of all modules
+
+int main() {
+  // allModules contains a list of all modules from your project
+  // you might want to call something like this:
+  // return runUnitTests!allModules;
+}
+```
+
+execute:
+`dub test --main-file=customTest.d`
