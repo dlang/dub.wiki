@@ -3,6 +3,7 @@ Various Dub Recipes
 
 * [Creating windows package that has 32 and 64-bit dlls](#creating-windows-package-that-has-32-and-64-bit-dlls)
 * [Working with submodules or packages that are not in the registry](#working-with-submodules-or-packages-that-are-not-in-the-registry)
+* [Adding multiple versions of a local package](#adding-multiple-versions-of-a-local-package)
 * [Creating a custom main for the test build](#creating-a-custom-main-for-the-test-build)
 
 ###Creating windows package that has 32 and 64-bit dlls
