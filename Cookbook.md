@@ -12,7 +12,7 @@ Various Dub Recipes
   Dub offers [copyFiles](http://code.dlang.org/package-format#build-settings) build setting that we will use to get things done. This option allows to copy files to the applications directory. Also this option can have platform specific suffixes, which we will use to copy specific files to each platform.
 3. Put these lines in your dub.json. They will copy every `.dll` file found in lib folder into application folder.
 
-  ```
+  ```json
 "copyFiles-windows-x86" : ["lib/*.dll"],
 "copyFiles-windows-x86_64" : ["lib64/*.dll"],
 ```
@@ -33,7 +33,7 @@ It is a common practice to either have a project as a git submodule of a master 
 In this setup, setting the project to depend on a project at a given path, rather than looking up the repository, can come handy.
 Here's an example of such a package:
 
-````
+````json
 {
 	"name": "dlang-org",
 	"dependencies": [
@@ -66,13 +66,13 @@ See [#525](https://github.com/D-Programming-Language/dub/issues/525) for more de
 You can override the main function that dub creates by passing the path of the file with the custom main implementation to `--main-file` flag. 
 
 example customTest.d
-```
+```d
 import dub_test_root; //import the list of all modules
 
 int main() {
   // allModules contains a list of all modules from your project
   // you might want to call something like this:
-  // return runUnitTests!allModules;
+  return runUnitTests!allModules;
 }
 ```
 
