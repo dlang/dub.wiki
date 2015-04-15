@@ -5,6 +5,7 @@ Various Dub Recipes
 * [Working with submodules or packages that are not in the registry](#working-with-submodules-or-packages-that-are-not-in-the-registry)
 * [Adding multiple versions of a local package](#adding-multiple-versions-of-a-local-package)
 * [Creating a custom main for the test build](#creating-a-custom-main-for-the-test-build)
+* [Getting a list of import paths](#getting-a-list-of-import-paths)
 
 ###Creating windows package that has 32 and 64-bit dlls
 1. Create `lib` and `lib64` folders in your project root (the same folder as `dub.json`)
@@ -79,3 +80,12 @@ int main() {
 
 execute:
 `dub test --main-file=customTest.d`
+
+###Getting a list of import paths
+
+By parsing the output of `dub describe` with [jq](http://stedolan.github.io/jq/) you can get a list of import paths of a project.
+
+```sh
+dub describe | jq '.packages | .[] | .path as $path | .importPaths | .[] | $path + .'
+dub describe | jq '.packages | .[] | .path as $path | .stringImportPaths | .[] | $path + .'
+```
