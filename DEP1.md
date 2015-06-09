@@ -108,6 +108,8 @@ Inside of build setting values, it is possible to use variables using dollar not
   <tr><td>targetPath</td><td><code>string</code></td><td>The destination path of the output binary - this command does not support platform specifications</td></tr>
   <tr><td>workingDirectory</td><td><code>string</code></td><td>The directory from which the generated executable will be run (defaults to "targetPath") - this command does not support platform specifications</td></tr>
   <tr><td>subConfiguration</td><td><code>string string</code></td><td>Locks the dependency given in the first argument to the configurations given as the second argument - this command does not support platform specifications</td></tr>
+  <tr><td>buildRequirements</td><td><code>string[]</code></td><td>List of required settings for the build process. See the build requirements section for details.</td></tr>
+  <tr><td>buildOptions</td><td><code>string[]</code></td><td>List of build option identifiers (corresponding to compiler flags) - see the build options section for details.</td></tr>
   <tr><td>dflags</td><td><code>string ...</code></td><td>Additional flags passed to the D compiler - note that these flags are usually specific to the compiler in use, but a set of flags is automatically translated from DMD to the selected compiler</td></tr>
   <tr><td>lflags</td><td><code>string ...</code></td><td>Additional flags passed to the linker - note that these flags are usually specific to the linker in use</td></tr>
   <tr><td>libs</td><td><code>string ...</code></td><td>A list of external library names - depending on the compiler, these will be converted to the proper linker flag (e.g. "ssl" might get translated to "-L-lssl")</td></tr>
