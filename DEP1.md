@@ -102,6 +102,7 @@ Inside of build setting values, it is possible to use variables using dollar not
 <table>
   <tr><th>Name</th><th>Arguments</th><th>Description</th></tr>
   <tr><td>dependency</td><td><code>string version=string ...</code></td><td>A single dependency - see next section for how version specifications look like</td></tr>
+  <tr><td>systemDependencies</td><td><code>string</code></td><td>A textual description of the required system dependencies (external C libraries) required by the package. This will be visible on the registry and will be displayed in case of linker errors.</td></tr>
   <tr><td>targetType</td><td><code>string</code></td><td>Specifies a specific target type - this command does not support platform specifications</td></tr>
   <tr><td>targetName</td><td><code>string</code></td><td>Sets the base name of the output file; type and platform specific pre- and suffixes are added automatically - this command does not support platform specifications</td></tr>
   <tr><td>targetPath</td><td><code>string</code></td><td>The destination path of the output binary - this command does not support platform specifications</td></tr>
