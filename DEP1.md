@@ -119,13 +119,13 @@ Inside of build setting values, it is possible to use variables using dollar not
   <tr><td>mainSourceFile</td><td><code>string</code></td><td>Determines the file that contains the main() function. This field can be used by dub to exclude this file in situations where a different main function is defined (e.g. for "dub test") - this field does not support platform suffixes</td></tr>
   <tr><td>copyFiles</td><td><code>string ...</code></td><td>Files that are copied to the applications directory - typically these are DLLs on Windows</td></tr>
   <tr><td>versions</td><td><code>string ...</code></td><td>A list of D versions to be defined during compilation
+  <tr><td>debugVersions</td><td><code>string ...</code></td><td>A list of D debug identifiers to be defined during compilation</td></tr>
   <tr><td>importPaths</td><td><code>string ...</code></td><td>Additional import paths to search for D modules (the soruce/ folder is used by default as a source folder, if it exists)</td></tr>
   <tr><td>stringImportPaths</td><td><code>string ...</code></td><td>Additional import paths to search for string imports/views (the views/ folder is used by default as a string import folder, if it exists)</td></tr>
   <tr><td>preGenerateCommands</td><td><code>string ...</code></td><td>A list of shell commands that is executed before project generation is started</td></tr>
   <tr><td>postGenerateCommands</td><td><code>string ...</code></td><td>A list of shell commands that is executed after project generation is finished</td></tr>
   <tr><td>preBuildCommands</td><td><code>string ...</code></td><td>A list of shell commands that is executed always before the project is built</td></tr>
   <tr><td>postBuildCommands</td><td><code>string ...</code></td><td>A list of shell commands that is executed always after the project is built</td></tr>
-  <tr><td>buildRequirements</td><td><code>string ...</code></td><td>List of required settings for the build process. See the build requirements section for details.</td></tr>
 </table>
 
 ### Version specifications
