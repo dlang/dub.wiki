@@ -6,3 +6,4 @@ ID           | Description                                          | Status
 ~~[[DEP2]]~~ | ~~Separate compilation and caching of dependencies~~ | Implemented
 [[DEP3]]     | Support DUB package based extensibility              | Draft
 [[DEP4]]     | Control flow directives                              | Draft
+[[DEP5]]     | C/C++ support                                        | Draft
