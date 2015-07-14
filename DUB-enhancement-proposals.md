@@ -4,3 +4,4 @@ ID           | Description                                          | Status
 -------------|------------------------------------------------------|------------
 ~~[[DEP1]]~~ | ~~SDL based package format draft~~                   | Implemented
 ~~[[DEP2]]~~ | ~~Separate compilation and caching of dependencies~~ | Implemented
+[[DEP3]]     | Support DUB package based extensibility              | Draft
