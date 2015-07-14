@@ -2,5 +2,5 @@ The following list contains proposals for extending DUB's functionality. Everyon
 
 ID           | Description                                          | Status
 -------------|------------------------------------------------------|------------
-~~[[DEP1]]~~ | ~~SDL based package format draft ~~                  | Implemented
+~~[[DEP1]]~~ | ~~SDL based package format draft~~                   | Implemented
 ~~[[DEP2]]~~ | ~~Separate compilation and caching of dependencies~~ | Implemented
