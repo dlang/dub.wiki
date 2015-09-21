@@ -7,3 +7,4 @@ ID           | Description                                          | Status
 [[DEP3]]     | Support DUB package based extensibility              | Draft
 [[DEP4]]     | Control flow directives                              | Draft
 [[DEP5]]     | C/C++ support                                        | Draft
+[[DEP6]]     | Git support                                        | Draft
