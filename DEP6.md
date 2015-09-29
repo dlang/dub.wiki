@@ -13,7 +13,7 @@ This proposal provides a way of defining git repositories as a dependency for a 
 We should be able to provide a particular commit by setting the sha
 
 ```
-dependency "vibe-d" version="~0ff563dbff036a1fb1de20277d15ac49ab5847a8"
+dependency "vibe-d" commit="~0ff563dbff036a1fb1de20277d15ac49ab5847a8"
 ```
 
 ### Using a particular repository
@@ -21,7 +21,7 @@ dependency "vibe-d" version="~0ff563dbff036a1fb1de20277d15ac49ab5847a8"
 We should be able to provide a custom repository location that will be cloned using git
 
 ```
-dependency "vibe-d" version="~master" location="https://github.com/rejectedsoftware/vibe.d.git"
+dependency git="https://github.com/rejectedsoftware/vibe.d.git" commit="~0ff563dbff036a1fb1de20277d15ac49ab5847a8"
 ```
 
 
