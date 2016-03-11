@@ -16,12 +16,12 @@ Reviewers:
 | compilers.dmd                | A  |
 | compilers.gdc                | A  |
 | compilers.ldc                | A  |
-| generators.build             |    |
-| generators.cmake             |    |
-| generators.generator         |    |
-| generators.sublimetext       |    |
-| generators.targetdescription |    |
-| generators.visuald           |    |
+| generators.build             | A  |
+| generators.cmake             | A  |
+| generators.generator         | A  |
+| generators.sublimetext       | A  |
+| generators.targetdescription | A  |
+| generators.visuald           | A  |
 | recipe.io                    | AD |
 | recipe.json                  | A  |
 | recipe.packagerecipe         | -- |
