@@ -33,7 +33,7 @@ Reviewers:
 | dub                          |    |
 | init                         | AD |
 | package_                     | AD |
-| packagemanager               |    |
+| packagemanager               | A  |
 | packagesupplier              |    |
 | platform                     | AD |
 | project                      |    |
