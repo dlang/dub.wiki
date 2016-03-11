@@ -4,7 +4,7 @@ Review markers:
  - (empty) - not reviewed
  - A - API approved
  - AD - API + documentation approved
- - X - Not approved in current form
+ - -- - Not approved in current form
 
 Reviewers:
  - SL: Sönke Ludwig
@@ -22,12 +22,12 @@ Reviewers:
 | generators.sublimetext       |    |
 | generators.targetdescription |    |
 | generators.visuald           |    |
-| recipe.io                    |    |
-| recipe.json                  |    |
-| recipe.packagerecipe         |    |
-| recipe.sdl                   |    |
+| recipe.io                    | AD |
+| recipe.json                  | A  |
+| recipe.packagerecipe         | -- |
+| recipe.sdl                   | A  |
 | commandline                  | AD |
-| dependency                   |    |
+| dependency                   | AD |
 | dependencyresolver           |    |
 | description                  | AD |
 | dub                          |    |
