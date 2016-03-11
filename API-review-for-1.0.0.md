@@ -11,7 +11,7 @@ Reviewers:
 
 | File                         | SL |
 |------------------------------|----|
-| compilers.buildsettings      |    |
+| compilers.buildsettings      | A  |
 | compilers.compiler           | -- |
 | compilers.dmd                | A  |
 | compilers.gdc                | A  |
@@ -28,13 +28,15 @@ Reviewers:
 | recipe.sdl                   | A  |
 | commandline                  | AD |
 | dependency                   | AD |
-| dependencyresolver           |    |
+| dependencyresolver           | A? |
 | description                  | AD |
-| dub                          |    |
+| dub                          | -- |
 | init                         | AD |
 | package_                     | AD |
 | packagemanager               | A  |
-| packagesupplier              |    |
+| packagesupplier              | -- |
 | platform                     | AD |
-| project                      |    |
+| project                      | -- |
 | semver                       | AD |
+
+The `dependencyresolver` module *might* need to receive interface changes in conjunction with the planned new resolution algorithm.
