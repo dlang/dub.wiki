@@ -26,15 +26,15 @@ Reviewers:
 | recipe.json                  |    |
 | recipe.packagerecipe         |    |
 | recipe.sdl                   |    |
-| commandline                  |    |
+| commandline                  | AD |
 | dependency                   |    |
 | dependencyresolver           |    |
-| description                  |    |
+| description                  | AD |
 | dub                          |    |
-| init                         |    |
+| init                         | AD |
 | package_                     | AD |
 | packagemanager               |    |
 | packagesupplier              |    |
-| platform                     |    |
+| platform                     | AD |
 | project                      |    |
-| semver                       |    |
+| semver                       | AD |
