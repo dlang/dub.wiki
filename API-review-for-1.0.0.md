@@ -12,10 +12,11 @@ Reviewers:
 | File                         | SL |
 |------------------------------|----|
 | compilers.buildsettings      | A  |
-| compilers.compiler           | -- |
+| compilers.compiler           | AD |
 | compilers.dmd                | A  |
 | compilers.gdc                | A  |
 | compilers.ldc                | A  |
+| compilers.utils              | AD |
 | generators.build             | A  |
 | generators.cmake             | A  |
 | generators.generator         | A  |
