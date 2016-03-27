@@ -9,35 +9,35 @@ Review markers:
 Reviewers:
  - SL: Sönke Ludwig
 
-| File                         | SL |
-|------------------------------|----|
-| compilers.buildsettings      | A  |
-| compilers.compiler           | AD |
-| compilers.dmd                | A  |
-| compilers.gdc                | A  |
-| compilers.ldc                | A  |
-| compilers.utils              | AD |
-| generators.build             | A  |
-| generators.cmake             | A  |
-| generators.generator         | A  |
-| generators.sublimetext       | A  |
-| generators.targetdescription | A  |
-| generators.visuald           | A  |
-| recipe.io                    | AD |
-| recipe.json                  | A  |
-| recipe.packagerecipe         | -- |
-| recipe.sdl                   | A  |
-| commandline                  | AD |
-| dependency                   | AD |
-| dependencyresolver           | A? |
-| description                  | AD |
-| dub                          | -- |
-| init                         | AD |
-| package_                     | AD |
-| packagemanager               | A  |
-| packagesupplier              | -- |
-| platform                     | AD |
-| project                      | -- |
-| semver                       | AD |
+| File                         | SL | Notes |
+|------------------------------|----|-------|
+| compilers.buildsettings      | A  | |
+| compilers.compiler           | AD | |
+| compilers.dmd                | A  | |
+| compilers.gdc                | A  | |
+| compilers.ldc                | A  | |
+| compilers.utils              | AD | |
+| generators.build             | A  | |
+| generators.cmake             | A  | |
+| generators.generator         | A  | |
+| generators.sublimetext       | A  | |
+| generators.targetdescription | A  | |
+| generators.visuald           | A  | |
+| recipe.io                    | AD | |
+| recipe.json                  | A  | |
+| recipe.packagerecipe         | -- | getPlatformSettings/collectFiles doesn't process variables in path entries. Fixing this will require an API change |
+| recipe.sdl                   | A  | |
+| commandline                  | AD | |
+| dependency                   | AD | |
+| dependencyresolver           | A? | Pending algorithm re-implementation. *Might* alter the API, but is good for now. |
+| description                  | AD | |
+| dub                          | -- | |
+| init                         | AD | |
+| package_                     | AD | |
+| packagemanager               | A  | |
+| packagesupplier              | -- | |
+| platform                     | AD | |
+| project                      | -- | |
+| semver                       | AD | |
 
 The `dependencyresolver` module *might* need to receive interface changes in conjunction with the planned new resolution algorithm.
