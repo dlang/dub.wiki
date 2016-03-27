@@ -35,7 +35,7 @@ Reviewers:
 | init                         | AD | |
 | package_                     | AD | |
 | packagemanager               | A  | |
-| packagesupplier              | -- | |
+| packagesupplier              | AD | |
 | platform                     | AD | |
 | project                      | -- | |
 | semver                       | AD | |
