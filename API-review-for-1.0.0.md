@@ -31,7 +31,7 @@ Reviewers:
 | dependency                   | AD | |
 | dependencyresolver           | A? | Pending algorithm re-implementation. *Might* alter the API, but is good for now. |
 | description                  | AD | |
-| dub                          | -- | |
+| dub                          | AD | |
 | init                         | AD | |
 | package_                     | AD | |
 | packagemanager               | A  | |
