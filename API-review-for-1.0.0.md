@@ -37,7 +37,7 @@ Reviewers:
 | packagemanager               | A  | |
 | packagesupplier              | AD | |
 | platform                     | AD | |
-| project                      | -- | |
+| project                      | A  | |
 | semver                       | AD | |
 
 The `dependencyresolver` module *might* need to receive interface changes in conjunction with the planned new resolution algorithm.
