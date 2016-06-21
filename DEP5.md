@@ -28,9 +28,9 @@ The selected language influences the behavior of certain build settings:
  - "dflags": These flags are ignored for building packages with a language other than "D" (the default). However, they are still subject to inheritance to other packages in the package hierarchy.
  - "cflags"/"cxxflags": Similarly, these fields only have an effect if they match the selected language. These fields are generally not subject to inheritance.
  - "sourcePaths": Depending on the selected language, the file extensions that are searched differ:
-    - D: "*.d"
-    - C: "*.c"
-    - C++: "*.cpp", "*.cc"
+    - D: `"*.d"`
+    - C: `"*.c"`
+    - C++: `"*.cpp", "*.cc"`
  - "buildOptions"/"buildRequirements": Build options are matched as good as possible to the current compiler. Not all build options have a corresponding command line flag for every compiler, in which case they will be ignored.
  - "stringImportPaths": Ignored for package with a language other than "D", but inherited to upstream projects.
 
