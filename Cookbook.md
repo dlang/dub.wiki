@@ -7,20 +7,20 @@ Various Dub Recipes
 * [Creating a custom main for the test build](#creating-a-custom-main-for-the-test-build)
 * [Getting a list of import paths](#getting-a-list-of-import-paths)
 
-###Creating windows package that has 32 and 64-bit dlls
+### Creating windows package that has 32 and 64-bit dlls
 1. Create `lib` and `lib64` folders in your project root (the same folder as `dub.json`)
 
 2. Put your 32-bit dll files in a `lib` folder and 64-bit dlls in `lib64`  
   Dub offers [copyFiles](http://code.dlang.org/package-format#build-settings) build setting that we will use to get things done. This option allows to copy files to the applications directory. Also this option can have platform specific suffixes, which we will use to copy specific files to each platform.
 3. Put these lines in your dub.json. They will copy every `.dll` file found in lib folder into application folder.
 
-  ```json
+```json
 "copyFiles-windows-x86" : ["lib/*.dll"],
 "copyFiles-windows-x86_64" : ["lib64/*.dll"],
 ```
 * Final folder structure:
 
-  ```
+```
   project
       dub.json
       /lib
@@ -29,7 +29,7 @@ Various Dub Recipes
             freetype.dll, etc. 64-bit version
 ```
 
-###Working with submodules or packages that are not in the registry
+### Working with submodules or packages that are not in the registry
 
 It is a common practice to either have a project as a git submodule of a master project, or to use an unregistered project as a dependency for development.
 In this setup, setting the project to depend on a project at a given path, rather than looking up the repository, can come handy.
@@ -52,7 +52,7 @@ dub add-local myrepo
 dub list
 ```
 
-###Adding multiple versions of a local package
+### Adding multiple versions of a local package
 
 To use different versions of a local package, one can clone the local repo, check out specific versions, and `dub add-local` each clone.
 ```sh
@@ -63,7 +63,7 @@ dub add-local myrepo-0.2.1
 ```
 See [#525](https://github.com/D-Programming-Language/dub/issues/525) for more details.
 
-###Creating a custom main for the test build
+### Creating a custom main for the test build
 
 You can override the main function that dub creates by passing the path of the file with the custom main implementation to `--main-file` flag. 
 
@@ -81,7 +81,7 @@ int main() {
 execute:
 `dub test --main-file=customTest.d`
 
-###Getting a list of import paths
+### Getting a list of import paths
 
 By parsing the output of `dub describe` with [jq](http://stedolan.github.io/jq/) you can get a list of import paths of a project.
 
