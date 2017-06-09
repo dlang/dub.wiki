@@ -99,4 +99,4 @@ By default when compiling on macOS a binary for the current version of the opera
 "lflags-osx": ["-macosx_version_min", "10.7", "-lcrt1.o"]
 ```
 
-When specifying the `-macosx_version_min` flag it's also necessary to link with `crt1.o`, which is part of the C runtime, for the linker to be able to find the `start` symbol.
+When specifying the `-macosx_version_min` flag it's also necessary to link with `crt1.o`, which is part of the C runtime, for the linker to be able to find the `start` symbol. Adding the `-osx` suffix to `lflags` makes sure that these linker flags will only be used when building on macOS.
