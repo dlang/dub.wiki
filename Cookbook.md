@@ -6,6 +6,7 @@ Various Dub Recipes
 * [Adding multiple versions of a local package](#adding-multiple-versions-of-a-local-package)
 * [Creating a custom main for the test build](#creating-a-custom-main-for-the-test-build)
 * [Getting a list of import paths](#getting-a-list-of-import-paths)
+* [Building for older versions of macOS](#building-for-older-versions-of-macos)
 
 ### Creating windows package that has 32 and 64-bit dlls
 1. Create `lib` and `lib64` folders in your project root (the same folder as `dub.json`)
@@ -89,3 +90,13 @@ By parsing the output of `dub describe` with [jq](http://stedolan.github.io/jq/)
 dub describe | jq '.packages | .[] | .path as $path | .importPaths | .[] | $path + .'
 dub describe | jq '.packages | .[] | .path as $path | .stringImportPaths | .[] | $path + .'
 ```
+
+### Building for older versions of macOS
+
+By default when compiling on macOS a binary for the current version of the operating system is created. If you want to be able to run the binary on an older version of macOS it's necessary to specify the minimum deployment target. This can be done with the `-macosx_version_min` linker flag.
+
+```json
+"lflags-osx": ["-macosx_version_min", "10.7", "-lcrt1.o"]
+```
+
+When specifying the `-macosx_version_min` flag it's also necessary to link with `crt1.o`, which is part of the C runtime, for the linker to be able to find the `start` symbol.
