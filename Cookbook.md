@@ -1,6 +1,7 @@
 Various Dub Recipes
 ===================
 
+* [Creating a library package that also comes with an executable](#creating-a-library-package-that-also-comes-with-an-executable)
 * [Creating windows package that has 32 and 64-bit dlls](#creating-windows-package-that-has-32-and-64-bit-dlls)
 * [Working with submodules or packages that are not in the registry](#working-with-submodules-or-packages-that-are-not-in-the-registry)
 * [Adding multiple versions of a local package](#adding-multiple-versions-of-a-local-package)
@@ -8,10 +9,19 @@ Various Dub Recipes
 * [Getting a list of import paths](#getting-a-list-of-import-paths)
 * [Building for older versions of macOS](#building-for-older-versions-of-macos)
 
+### Creating a library package that also comes with an executable
+A common use-case for this is a library with an executable CLI tool, e.g. [`convert`](https://imagemagick.org/script/convert.php) for [ImageMagick](http://www.imagemagick.org), a compression tool like zip and it's library, but also dub itself can be used as executable and library.
+
+The simplest way to support this is using multiple [configurations](http://code.dlang.org/package-format?lang=json#configurations), one with targetType `"executable"` and the other with `"library"`.
+
+Then you either exclude the executable's sources from the library config, see [dub](https://github.com/dlang/dub/blob/13581f86b02a914652490c3584ebc904d16aa62c/dub.sdl#L19) as example, or you include them by adjusting [mainSourceFile/sourceFiles/sourcePaths](http://code.dlang.org/package-format?lang=json#build-settings) in your application configuration, see [example](https://github.com/MartinNowak/hyphenate/blob/70307e2abb33e342bbadd4d2834453afe8b45c7b/dub.json#L15).
+
+Dub will only choose `"library"` targets when using packages as dependencies, so you can place your `"application"` first to make it the default. This allows to execute your package via `dub run mypkg`.
+
 ### Creating windows package that has 32 and 64-bit dlls
 1. Create `lib` and `lib64` folders in your project root (the same folder as `dub.json`)
 
-2. Put your 32-bit dll files in a `lib` folder and 64-bit dlls in `lib64`  
+2. Put your 32-bit dll files in a `lib` folder and 64-bit dlls in `lib64`
   Dub offers [copyFiles](http://code.dlang.org/package-format#build-settings) build setting that we will use to get things done. This option allows to copy files to the applications directory. Also this option can have platform specific suffixes, which we will use to copy specific files to each platform.
 3. Put these lines in your dub.json. They will copy every `.dll` file found in lib folder into application folder.
 
@@ -66,7 +76,7 @@ See [#525](https://github.com/D-Programming-Language/dub/issues/525) for more de
 
 ### Creating a custom main for the test build
 
-You can override the main function that dub creates by passing the path of the file with the custom main implementation to `--main-file` flag. 
+You can override the main function that dub creates by passing the path of the file with the custom main implementation to `--main-file` flag.
 
 example customTest.d
 ```d
