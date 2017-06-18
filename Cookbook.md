@@ -49,10 +49,10 @@ Here's an example of such a package:
 ````json
 {
 	"name": "dlang-org",
-	"dependencies": [
+	"dependencies": {
 		"libddoc": { "path": "./libddoc" },
 		"libdparse": { "path": "./libdparse" }
-	]
+	}
 }
 ````
 
