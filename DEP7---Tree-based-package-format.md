@@ -38,7 +38,8 @@ dependency
 	type \library
 	source \source/component1
 
-dependency
+- disabled dependency by commenting
+- dependency
 	name \component2
 	type \library
 	source \source/component2
