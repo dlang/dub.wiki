@@ -12,8 +12,8 @@ Comparison to JSON:
 Comparison to SDL:
 
 * Easy fast syntax
-* Deep nesting support
-* Syntax highlighting in few editors
+* Syntax highlighting in few editors (Idea, VSCode, Atom, SynWrite)
+* More implementations (D,TS/JS)
 
 Example dub.tree:
 
