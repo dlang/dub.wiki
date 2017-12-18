@@ -1,3 +1,6 @@
+Tree based package format
+=========================
+
 About Tree format: https://github.com/nin-jin/tree.d
 
 Comparison to JSON:
