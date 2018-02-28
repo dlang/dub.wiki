@@ -8,6 +8,7 @@ Various Dub Recipes
 * [Creating a custom main for the test build](#creating-a-custom-main-for-the-test-build)
 * [Getting a list of import paths](#getting-a-list-of-import-paths)
 * [Building for older versions of macOS](#building-for-older-versions-of-macos)
+* [Compiling a C dependency](#compiling-a-c-dependency)
 
 ### Creating a library package that also comes with an executable
 A common use-case for this is a library with an executable CLI tool, e.g. [`convert`](https://imagemagick.org/script/convert.php) for [ImageMagick](http://www.imagemagick.org), a compression tool like zip and it's library, but also dub itself can be used as executable and library.
@@ -110,3 +111,17 @@ By default when compiling on macOS a binary for the current version of the opera
 ```
 
 When specifying the `-macosx_version_min` flag it's also necessary to link with `crt1.o`, which is part of the C runtime, for the linker to be able to find the `start` symbol. Adding the `-osx` suffix to `lflags` makes sure that these linker flags will only be used when building on macOS.
+
+### Compiling a C dependency
+
+Use `preBuildCommands` to compile C code and `sourceFiles` to add object files or archives.
+See [linenoise/dub.sdl](https://github.com/MartinNowak/linenoise/blob/v1.1.0%2B1.0.0/dub.sdl) for an example configuration in a deimos package.
+
+```sdl
+configuration "vendored" {
+    targetType "sourceLibrary"
+    preBuildCommands "cd $PACKAGE_DIR; [ -f C/linenoise.o ] || cc -c -fPIC -o C/linenoise.o C/linenoise.c" platform="posix"
+    sourceFiles "C/linenoise.o" platform="posix"
+}
+```
+Users of the library can select `subConfiguration "linenoise" "vendored"` to use the vendored C code instead of linking against a system-wide library.
