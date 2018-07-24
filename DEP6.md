@@ -28,3 +28,7 @@ dependency git="https://github.com/rejectedsoftware/vibe.d.git" commit="~0ff563d
 ## Other implementations
 
 You can see the npm (node.js package manager) declaration [here](https://docs.npmjs.com/files/package.json#dependencies)
+
+## See also
+
+Unfinished pr https://github.com/dlang/dub/pull/1403
