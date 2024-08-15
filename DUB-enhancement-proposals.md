@@ -9,3 +9,4 @@ ID           | Description                                          | Status
 [[DEP5]]     | C/C++ support                                        | Draft
 [[DEP6]]     | Git support                                          | Draft
 [[DEP7]]     | Tree based package format                            | Draft
+[[DEP8]]     | Allow DUB-publishing from privately hosted repos     | Draft
